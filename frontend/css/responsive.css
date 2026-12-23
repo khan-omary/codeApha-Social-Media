@@ -1,0 +1,182 @@
+@media (max-width: 1100px) {
+    .layout {
+        gap: 18px;
+        grid-template-columns: 177px minmax(0, 1fr) 260px;
+    }
+    .writers {
+        padding: 17px 13px;
+    }
+}
+@media (max-width: 960px) {
+    .right {
+        display: none;
+    }
+    .layout {
+        max-width: 845px;
+        grid-template-columns: 180px minmax(0, 1fr);
+    }
+    .bar {
+        grid-template-columns: 180px minmax(0, 1fr) auto;
+    }
+}
+@media (max-width: 900px) {
+    .auth-layout {
+        display: block;
+    }
+    .art {
+        display: none;
+    }
+    .form-panel .logo {
+        display: flex;
+        margin-bottom: 42px;
+    }
+    .auth-panel,
+    .auth-layout .auth-panel {
+        padding: 32px 22px 52px;
+    }
+    .auth-panel .theme {
+        top: 28px;
+        right: 22px;
+    }
+}
+@media (max-width: 720px) {
+    .layout {
+        width: min(96%, 610px);
+        gap: 10px;
+    }
+    .bar {
+        grid-template-columns: auto minmax(0, 1fr) auto;
+        min-height: 62px;
+        padding: 0 6px;
+    }
+    .bar .logo {
+        font-size: 20px;
+        gap: 5px;
+    }
+    .bar .logo img {
+        width: 29px;
+        height: 29px;
+    }
+    .actions {
+        gap: 4px;
+    }
+    #search input {
+        padding: 8px 8px 8px 32px;
+        font-size: 14px;
+    }
+    #search > [data-icon] {
+        left: 10px;
+        top: 10px;
+    }
+    #search svg {
+        width: 17px;
+        height: 17px;
+    }
+    #results {
+        position: fixed;
+        top: 62px;
+        left: 3vw;
+        width: 94vw;
+    }
+    .shell {
+        display: block;
+        padding: 16px 3px 105px;
+    }
+    .left {
+        position: fixed;
+        top: auto;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        z-index: 9;
+        background: var(--paper);
+        padding: 5px 6px calc(5px + env(safe-area-inset-bottom));
+        border-top: 1px solid var(--line);
+    }
+    .left nav {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 2px;
+    }
+    .left nav > a,
+    .left nav > button:not(.primary),
+    .left nav > #write {
+        white-space: nowrap;
+        flex-direction: column;
+        justify-content: center;
+        gap: 3px;
+        font-size: 11px;
+        padding: 6px 0;
+        min-height: 50px;
+        margin: 0;
+        text-align: center;
+    }
+    .left nav > #write {
+        grid-column: 3;
+        grid-row: 1;
+        font-size: 0;
+        gap: 0;
+        border-radius: 50%;
+        width: 48px;
+        min-height: 48px;
+        justify-self: center;
+        align-self: center;
+    }
+    #write svg {
+        width: 23px;
+        height: 23px;
+    }
+    .account,
+    #logout {
+        display: none;
+    }
+    .mobile-only {
+        display: inline-flex !important;
+    }
+    .page-title h1 {
+        font-size: 23px;
+    }
+    .page-title {
+        margin: 0 3px 13px;
+    }
+    .tabs a {
+        padding: 5px 10px;
+        font-size: 12px;
+    }
+    .composer,
+    .post {
+        padding: 16px 15px 10px;
+        margin-bottom: 12px;
+    }
+    .post > .user-text {
+        font-size: 16px;
+    }
+    .avatar:not(.xl) {
+        width: 36px;
+        height: 36px;
+        font-size: 13px;
+    }
+    .composer textarea {
+        padding-top: 5px;
+        font-size: 16px;
+    }
+    .profile {
+        padding-inline: 16px;
+    }
+    .comment p {
+        margin-left: 0;
+    }
+    #toasts {
+        bottom: 85px;
+    }
+}
+@media (max-width: 460px) {
+    .bar .logo img {
+        display: none;
+    }
+    .actions #myAvatar {
+        display: none;
+    }
+    .bar .theme {
+        width: 34px;
+    }
+}

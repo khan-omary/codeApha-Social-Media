@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Sign in · khanPost</title>
+    <link rel="icon" href="assets/icons/mark.svg">
+    <script src="js/theme.js"></script>
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script type="module" src="js/auth.js"></script>
+</head>
+<body data-page="login">
+    <noscript>Turn on JavaScript to use khanPost.</noscript>
+    <main class="auth-layout">
+        <section class="art">
+            <a class="logo" href="index.html"><img width="36" height="36" src="assets/icons/mark.svg" alt=""><span>khan<b>Post</b></span></a>
+            <div class="motto">
+                <h1>Every thought<br>deserves <em>a voice.</em></h1>
+            </div>
+        </section>
+        <section class="auth-panel">
+            <button class="icon-btn theme" type="button" aria-label="Toggle theme"></button>
+            <div class="form-panel">
+                <a class="logo" href="index.html"><img width="36" height="36" src="assets/icons/mark.svg" alt=""><span>khan<b>Post</b></span></a>
+                <h2>Welcome back</h2>
+                <p>Sign in to see what your circle is writing.</p>
+                <form method="post" id="loginForm">
+                <div class="field">
+                    <label for="email">Email address</label>
+                    <div class="input-wrap">
+                        <input type="email" name="email" id="email" placeholder="you@example.com" autocomplete="email" maxlength="255" required>
+                    </div>
+                </div>
+                <div class="field">
+                    <label for="password">Password</label>
+                    <div class="input-wrap">
+                        <input type="password" name="password" id="password" placeholder="Enter your password" autocomplete="current-password" required><button class="icon-btn reveal" type="button" aria-label="Show password" data-target="password"></button>
+                    </div>
+                </div>
+                    <p class="error" role="alert" hidden></p>
+                    <button type="submit" class="primary" disabled>Sign in</button>
+                </form>
+                <p class="switch">New to khanPost? <a href="register.html">Create an account</a></p>
+            </div>
+        </section>
+    </main>
+    <div id="toasts" aria-live="polite"></div>
+</body>
+</html>

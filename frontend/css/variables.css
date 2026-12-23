@@ -1,0 +1,35 @@
+:root {
+    --primary: #087f5b;
+    --hover: #066649;
+    --on: #fff;
+    --soft: #e4f4ec;
+    --bg: #f5f8f6;
+    --paper: #fff;
+    --ink: #152d25;
+    --muted: #5d7069;
+    --line: #dce6e0;
+    --field: #b9c8c0;
+    --danger: #bb334e;
+    --shadow: 0 12px 36px #00251d14;
+    --radius: 18px;
+    --font: Inter, 'Segoe UI', system-ui, sans-serif;
+    --reader: Georgia, 'Times New Roman', serif;
+    --pashto: 'Noto Naskh Arabic', 'Segoe UI', Tahoma, sans-serif;
+    color-scheme: light;
+}
+
+[data-theme='dark'] {
+    --primary: #52d9aa;
+    --hover: #73edc3;
+    --on: #062e22;
+    --soft: #183e32;
+    --bg: #0d1815;
+    --paper: #15241f;
+    --ink: #edf6f1;
+    --muted: #a8bdb4;
+    --line: #2a4038;
+    --field: #526860;
+    --danger: #ff899e;
+    --shadow: 0 12px 36px #0003;
+    color-scheme: dark;
+}
